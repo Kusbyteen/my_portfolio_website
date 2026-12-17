@@ -1,0 +1,9 @@
+.evn
+node_modules/
+.next/
+out/
+.env
+.env.*
+.emv
+LinkedIn.pdf
+npm-debug.log*
